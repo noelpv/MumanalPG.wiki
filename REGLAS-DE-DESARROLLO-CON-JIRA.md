@@ -1,9 +1,7 @@
 1.	Antes De empezar a desarrollar se de realizar una actualización del repositorio en el branch correspondiente a la iteración actual.
 
 > Ej: Si nos encontramos en la iteración 1 entonces se debe hacer
-
 > ``$ git checkout iteracion1``
-
 > ``$ git pull``
 
 2.	En Jira se debe cambiar el estado de la tarea asignada en la que se está trabajando a “EN CURSO”.
