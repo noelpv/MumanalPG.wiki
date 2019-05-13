@@ -10,4 +10,5 @@
 3.	Estimar el tiempo en caso de que no se encuentre estimado, y si no está de acuerdo con la estimación actual, modificarlo según su criterio.
 4.	Cuando haya terminado el desarrollo de la tarea subir al repositorio cambiando el mensaje del “commit” según el número de tarea en JIRA. Ej: Si estaba trabajando en la tarea MUM-1, se debe poner en el mensaje “[MUM-1]: alguna descripción”.
 5.	Una vez terminada la tarea registrar en JIRA el tiempo trabajado. Ej: Si ha trabajado en la tarea durante 6 horas y 20 minutos, se debe registrar “6h 20m” y cambiar el estado a “EN REVISION”.
+6.	Se debe agregar al manual de usuario la funcionalidad  agreagda (si corresponde).
 
