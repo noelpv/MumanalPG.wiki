@@ -15,3 +15,4 @@
 
 6.	Se debe agregar al manual de usuario la funcionalidad  agreagada (si corresponde).
 
+7.	Estar conectado a Slack todo el tiempo que esta trabajando
